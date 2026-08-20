@@ -1,0 +1,19 @@
+{
+  "name": "nexusarena-2026-genai-enabled-smart-stadium-tournament-operations-platform",
+  "version": "1.0.0",
+  "description": "FIFA World Cup 2026™ GenAI-Enabled Smart Stadium & Tournament Operations Platform",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y serve ."
+  },
+  "keywords": [
+    "fifa-world-cup-2026",
+    "genai",
+    "smart-stadium",
+    "tournament-operations",
+    "digital-twin",
+    "ai-concierge"
+  ],
+  "author": "",
+  "license": "MIT"
+}

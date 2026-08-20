@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexusArena-2026-GenAI-Enabled-Smart-Stadium-Tournament-Operations-Platform</title>
+  <meta name="description" content="State-of-the-art GenAI-enabled Smart Stadium and Tournament Operations Platform for FIFA World Cup 2026. Real-time crowd management, multilingual fan concierge, accessibility wayfinding, and incident triage.">
+  
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <!-- Top Navigation & Control Bar -->
+  <header class="app-header">
+    <div class="header-left">
+      <div class="brand-badge">
+        <span class="brand-icon">🏆</span>
+        <div class="brand-text">
+          <h1 class="brand-title">NexusArena <span class="text-neon">2026</span></h1>
+          <span class="brand-tagline">FIFA WORLD CUP™ SMART STADIUM OS</span>
+        </div>
+      </div>
+
+      <!-- Host Venue Dropdown Selector -->
+      <div class="venue-selector-box">
+        <label for="venue-select" class="selector-lbl">HOST VENUE:</label>
+        <select id="venue-select" onchange="app.updateStadium(this.value)">
+          <option value="metlife">MetLife Stadium (New York/NJ) - Final</option>
+          <option value="azteca">Estadio Azteca (Mexico City) - Opening</option>
+          <option value="sofi">SoFi Stadium (Los Angeles) - Quarterfinal</option>
+          <option value="bcplace">BC Place (Vancouver) - Pacific Hub</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Match Status & Weather Telemetry HUD -->
+    <div class="header-center">
+      <div id="header-match-badge" class="header-telemetry-badge">
+        <!-- Injected dynamically -->
+      </div>
+      <div id="header-weather-badge" class="header-weather-pill">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+
+    <!-- Role Switcher Tabs -->
+    <div class="header-right">
+      <nav class="nav-tabs-wrapper" role="tablist">
+        <button class="nav-tab active" data-view="operations" onclick="app.switchView('operations')">
+          <span class="tab-icon">🛡️</span> Operations Command
+        </button>
+        <button class="nav-tab" data-view="fan" onclick="app.switchView('fan')">
+          <span class="tab-icon">🎟️</span> Fan Companion
+        </button>
+        <button class="nav-tab" data-view="simulator" onclick="app.switchView('simulator')">
+          <span class="tab-icon">🔮</span> "What-If" Simulator
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Live Dynamic Ticker & Emergency Broadcast Marquee -->
+  <div class="ticker-banner">
+    <div class="ticker-content">
+      <span class="ticker-label"><span class="pulse-dot"></span> LIVE TELEMETRY:</span>
+      <span id="ticker-message">Optical Turnstiles: 98.4% fast-pass throughput across all active perimeter gates.</span>
+    </div>
+  </div>
+
+  <!-- Main Application Stage -->
+  <main class="main-stage">
+    <!-- Interactive 2.5D Stadium Digital Twin Visualizer (Shared between Ops & Fan views) -->
+    <section id="stadium-twin-section" class="stadium-twin-view-container">
+      <div id="stadium-twin-container"></div>
+    </section>
+
+    <!-- View 1: Operations Command Center -->
+    <section id="operations-container" class="view-panel" style="display: block;"></section>
+
+    <!-- View 2: Fan Experience & Multilingual AI Companion -->
+    <section id="fan-companion-container" class="view-panel" style="display: none;"></section>
+
+    <!-- View 3: What-If Crisis & Resilience Simulator -->
+    <section id="simulator-container" class="view-panel" style="display: none;"></section>
+  </main>
+
+  <!-- Footer Info Bar -->
+  <footer class="app-footer">
+    <div class="footer-left">
+      <span>FIFA World Cup 2026™ Smart Stadium Operations Standard • Powered by GenAI Decision Support</span>
+    </div>
+    <div class="footer-right">
+      <span class="badge-status-dot"><span class="dot-green"></span> 16 Host Cities Connected</span>
+      <span>ISO 20121 ESG Compliant</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/stadiums-data.js"></script>
+  <script src="js/genai-engine.js"></script>
+  <script src="js/stadium-twin.js"></script>
+  <script src="js/operations-center.js"></script>
+  <script src="js/fan-companion.js"></script>
+  <script src="js/simulator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
